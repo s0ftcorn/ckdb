@@ -3,7 +3,7 @@ publish: true
 title: OnlyFriends
 description: Services i offer to my friends
 created: 2025-06-26T09:11:33.793+02:00
-modified: 2026-12-14T20:16:55.036+01:00
+modified: 2026-12-14T21:46:14.438+01:00
 ---
 
 This is a list of "services" i offer to my friends. This is mostly stuff i have fun doing, so you are my excuse to do it✨
@@ -20,18 +20,18 @@ You want a handmade belt that will last for decades? Here is how this works:
 - If you dont have a fitting belt or to double check if what you measured makes remotely sense:
   - Measure the circumference where the belt would be. Keep in mind that the measuring tape is flat and a belt has some volume. The belt will not be the exact measured size.
   - This table as a rough guide:
-    | Pants Width inch | belt length cm | german pants size  |
-    | --------------- | -------------- | -------------------------- |
-    | 26              | 65             |                            |
-    | 28              | 70             | 42                         |
-    | 30              | 75             | 44                         |
-    | 32              | 80             | 48                         |
-    | 34              | 85             | 54                         |
-    | 36              | 90             | 56                         |
-    | 38              | 95             | 58                         |
-    | 40              | 100            | 60                         |
-    | 42              | 105            | 62                         |
-    | 44              | 110            | 64                         |
+    | Pants Width inch | belt length cm | german pants size  |\
+    | --------------- | -------------- | -------------------------- |\
+    | 26              | 65             |                            |\
+    | 28              | 70             | 42                         |\
+    | 30              | 75             | 44                         |\
+    | 32              | 80             | 48                         |\
+    | 34              | 85             | 54                         |\
+    | 36              | 90             | 56                         |\
+    | 38              | 95             | 58                         |\
+    | 40              | 100            | 60                         |\
+    | 42              | 105            | 62                         |\
+    | 44              | 110            | 64                         |\
     | 46              | 115            | 66                         |
 
     Sorry to all the lady-shaped bodies, i dont have enough knowledge about clothing sizes for you. Feel free to enlighten me!
