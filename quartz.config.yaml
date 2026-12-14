@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
   pageTitle: Corn Knowledge Database
-  pageTitleSuffix: "Mucho Subjective"
+  pageTitleSuffix: ""
   enableSPA: false
   enablePopovers: false
   analytics:
