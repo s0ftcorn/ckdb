@@ -2,10 +2,8 @@
 publish: true
 title: European Shoemakers and Sellers
 created: 2025-06-25T23:30:30.185+02:00
-modified: 2026-02-01T00:53:42.649+01:00
-cssclasses: ""
+modified: 2026-12-14T20:15:57.771+01:00
 ---
-
 
 - https://fredericcishoes.com
   - Historical/Reenactment
@@ -15,13 +13,15 @@ cssclasses: ""
   - Custom/Bespoke and Repairs
 - https://schuhbertl.com DE
 - https://www.steinkogler-bergschuh.at AT
+- https://paraboot.com FR
+- https://www.labottegardiane.com FR
 - Astorflex Italien
 - Bright Shoemakers Dänemark
 - Green Boots Portugal
 - Lennertson Belgien
 - Sandmann Deutschland
 - Old Mulla ???
-- Skråmträsk Schweden 
+- Skråmträsk Schweden
 - Urban Shepherd Portugal
 - William Lennon & Co UK
 - Yanko Spanien
@@ -34,5 +34,5 @@ cssclasses: ""
 - Meetmin ES(CN)
 - Carmina ES
 - La Vita Shoes DE
-- sandmanncraft.de 
+- sandmanncraft.de
 - https://sorbasshoes.com/
