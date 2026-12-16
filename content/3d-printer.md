@@ -2,7 +2,7 @@
 publish: true
 title: 3D Printer
 created: 2026-12-15T16:27:59.804+01:00
-modified: 2026-12-15T19:37:49.173+01:00
+modified: 2026-12-16T17:01:28.105+01:00
 ---
 
 # WORK IN PROGRESS
@@ -14,11 +14,12 @@ Gathered knowledge about 3d printers with an extra portion of subjectiveness.
 Assuming:
 
 - Every screw is gud'n'toight (\<s> Screw until it cracks, back off half a turn \</s>)
-- Your frame is square (check diagonally under 1mm is usually fine) and your axis are slop free
+- Your frame is square (check diagonally under 1mm is usually fine) and your axis are as slop free as possible
 - Your leadscrew stays straight the entire Z travel (sorry queer peeps) and your belts tight (some people use a frequency app, depends on setup)
 - No skipped steps on your stepper motors. Nothing snagging onto something when moving
 - Everything that needs lubrication is lubricated (Grease or oil for Linear Ball Bearings, _never_ for igus bushings. Oil for Leadscrew), usually a case of "bigger the glob, better the job"
-  Then:
+
+Then:
 
 0. Good filament. Recommendations: [das filament](https://dasfilament.de/), [prusament](https://www.prusa3d.com/de/kategorie/prusament/)
 1. Dry filament. Or in the words of Bob Ross "\[...] needs to be firm and dry, otherwise you end up being a mud mixer and you gonna be upset with me"
@@ -50,3 +51,7 @@ Assuming:
 - Linear rails need to be mounted to something, e.g. aluminimum extrusion, unless the axis is very light (bowden setup)
 - Gud linear rod cheaper
 - At least two linear rods per axis, in theory only one linear rail per axis. (Since one linear rail constrains movement in two directions, where as a linear rod only in one)
+
+# Maintenance
+
+TODO: Öl, Fett, Riemen, Düse, Reinigung
