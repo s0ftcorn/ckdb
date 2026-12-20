@@ -2,7 +2,7 @@
 publish: true
 title: Cool Shit
 created: 2025-06-25T23:30:30.184+02:00
-modified: 2026-12-14T20:15:10.280+01:00
+modified: 2026-12-20T21:51:15.150+01:00
 ---
 
 A list of cool shit. Sometimes Free and Open Source (FOSS), sometimes not.
