@@ -2,7 +2,7 @@
 publish: true
 title: Cool Shit
 created: 2025-06-25T23:30:30.184+02:00
-modified: 2026-12-20T21:51:15.150+01:00
+modified: 2026-12-20T21:56:16.086+01:00
 ---
 
 A list of cool shit. Sometimes Free and Open Source (FOSS), sometimes not.
@@ -17,7 +17,7 @@ https://terminplaner6.dfn.de/
 
 ### Activate Windows
 
-https://massgrave.dev/\
+https://massgrave.dev/
 Microsoft Lizenzen ist ein kompliziertes Thema, es gibt Möglichkeiten sich das Leben leichter zu  machen.
 
 ### Your Body Your Choice
@@ -26,7 +26,7 @@ https://www.selbstbestimmt-steril.de/
 
 ### Frank geht ran
 
-https://digitalcourage.de/frank-geht-ran\
+https://digitalcourage.de/frank-geht-ran
 Frank geht Ran, wenn du es nicht willst. Gib Franks Nummer leuten, dennen du deine nicht geben willst :)
 
 ### Drama Numbers
@@ -57,10 +57,10 @@ Open Source Software to generate bespoke sewing patterns: https://freesewing.eu/
 
 ### Snowflake
 
-https://snowflake.torproject.org/\
+https://snowflake.torproject.org/
 Help people gain access to uncensored internet
 
 ### Privacy is sexy
 
-https://privacy.sexy/\
+https://privacy.sexy/
 Privacy & security best practices for Windows, macOS and Linux in a simple to use tool.
